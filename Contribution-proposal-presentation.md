@@ -11,6 +11,13 @@ https://www.zettlr.com/
 ## What contribution are you planning to make? (1 point)
 
 https://github.com/Zettlr/Zettlr/issues/175
+Our basic goal is to implement a tray icon to the Zettlr, so that the user can have quick access to Zettlr via the icon. 
+Basic functions: 
+1. When close the Zettlr window, instead of exiting program, it shall run in the background of the system
+2. By left click the tray icon, the Zettlr window shall be pop out
+3. By right click the tray icon, a menu shall be displayed and provide a option to exit the Zettlr
+* Add option in preference to choose whether closing window of Zettlr would directly quit the program or hide in background
+* Right click menu have option to access to preference
 
 ## What will you need to do in order to get a contribution accepted? Steps? (4 points)
 
