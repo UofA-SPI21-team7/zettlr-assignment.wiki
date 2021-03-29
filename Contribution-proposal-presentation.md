@@ -29,6 +29,8 @@ https://github.com/Zettlr/Zettlr/issues/175
 1. Learning new code base
 2. Come across new issues during implementation
 3. Windows vs Mac vs Linux
+4. Learn the software building process
+5. Failure to get merge
 
 ## How do you plan to distribute the work? (1 point)
 
