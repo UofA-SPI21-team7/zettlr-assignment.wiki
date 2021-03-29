@@ -14,9 +14,26 @@ https://github.com/Zettlr/Zettlr/issues/175
 
 ## What will you need to do in order to get a contribution accepted? Steps? (4 points)
 
+1. Follow [CONTRIBUTING.md](https://github.com/Zettlr/Zettlr/blob/develop/)
+1. Fork Zettlr to our team space [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7)
+1. Create branch for issue 175
+1. Create design, user interface mock-ups
+1. Raise a pull request to merge issue 175 branch from UofA-SPI21-team7 fork to Zettlr master.
+1. Code, review, approvals
+1. Include unit testing
+1. Raise a pull request to merge issue 175 branch from UofA-SPI21-team7 fork to Zettlr master.
+1. Create documentation in accordance with [nathanlesage message](https://github.com/Zettlr/Zettlr/issues/175#issuecomment-809194834)
+
 ## What challenges do you expect to encounter? (2 points)
 
+1. Learning new code base
+
 ## How do you plan to distribute the work? (1 point)
+
+1. Create sub-issues within [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7) fork
+1. Create branches for sub-issues within [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7) fork
+1. Code within sub-issue branch
+1. Request UofA-SPI21-team7 review via pull review to merge to [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7) fork, issue 175 branch
 
 ## What’s your timeline? (1 point)
 
