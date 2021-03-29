@@ -15,9 +15,9 @@ Our basic goal is to implement a tray icon to the Zettlr, so that the user can h
 Basic functions: 
 1. When close the Zettlr window, instead of exiting program, it shall run in the background of the system
 2. By left click the tray icon, the Zettlr window shall be pop out
-3. By right click the tray icon, a menu shall be displayed and provide a option to exit the Zettlr
+3. By right click the tray icon, a menu shall be displayed and provide an option to exit the Zettlr
 * Add option in preference to choose whether closing window of Zettlr would directly quit the program or hide in background
-* Right click menu have option to access to preference
+* Right click menu have an option to access to preference
 
 ## What will you need to do in order to get a contribution accepted? Steps? (4 points)
 
@@ -25,7 +25,7 @@ Basic functions:
 1. Follow [CONTRIBUTING.md](https://github.com/Zettlr/Zettlr/blob/develop/)
 1. Fork Zettlr to our team space [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7)
 1. Create branch for issue 175
-1. Create design, user interface mock-ups
+1. Create design
 1. Include unit testing
 1. Code, review, approvals
 1. Raise a pull request to merge issue 175 branch from UofA-SPI21-team7 fork to Zettlr master.
