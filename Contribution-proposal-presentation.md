@@ -16,6 +16,7 @@ Basic functions:
 1. When close the Zettlr window, instead of exiting program, it shall run in the background of the system
 2. By left click the tray icon, the Zettlr window shall be pop out
 3. By right click the tray icon, a menu shall be displayed and provide an option to exit the Zettlr
+4. The tray icon feature shall be available on window 10, Mac and Linux.
 * Add option in preference to choose whether closing window of Zettlr would directly quit the program or hide in background
 * Right click menu have an option to access to preference
 
