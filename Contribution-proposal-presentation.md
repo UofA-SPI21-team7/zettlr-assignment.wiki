@@ -20,5 +20,13 @@ https://github.com/Zettlr/Zettlr/issues/175
 
 ## What’s your timeline? (1 point)
 
+Our plan is:
+- 12 Apr 21 – provide our design and user interface mock-ups
+- 3 May 21 – provide our initial code pull request
+- 17 May 21 – provide our updated code pull request, addressing review comments
+- 24 May 21 – provide documentation pull request
+
+
+
 > From [Contribution proposal presentation (team) assignment](https://myuni.adelaide.edu.au/courses/64871/assignments/214564)
 
