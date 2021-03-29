@@ -25,11 +25,13 @@ Basic functions:
 1. Follow [CONTRIBUTING.md](https://github.com/Zettlr/Zettlr/blob/develop/)
 1. Fork Zettlr to our team space [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7)
 1. Create branch for issue 175
+1. Identify the specific requirements of issue 175, and set these requirements as different sub-issues in issue board
 1. Create design
 1. Include unit testing
 1. Code, review, approvals
 1. Raise a pull request to merge issue 175 branch from UofA-SPI21-team7 fork to Zettlr master.
 1. Create documentation in accordance with [nathanlesage message](https://github.com/Zettlr/Zettlr/issues/175#issuecomment-809194834)
+1. Similar processes to documentation: folk to our repo -> assign tasks -> review document -> raise a pull request
 
 ## What challenges do you expect to encounter? (2 points)
 
@@ -50,7 +52,7 @@ Basic functions:
 ## What’s your timeline? (1 point)
 
 Our plan is:
-- 12 Apr 21 – provide our design and user interface mock-ups
+- 12 Apr 21 – provide our design
 - 3 May 21 – provide our initial code pull request
 - 17 May 21 – provide our updated code pull request, addressing review comments
 - 24 May 21 – provide documentation pull request
