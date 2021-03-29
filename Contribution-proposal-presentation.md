@@ -24,6 +24,7 @@ Basic functions:
 
 ## What will you need to do in order to get a contribution accepted? Steps? (4 points)
 Steps:
+
 1. Introduce team and state our team is interested in the issue
 1. Follow [CONTRIBUTING.md](https://github.com/Zettlr/Zettlr/blob/develop/)
 1. Fork Zettlr to our team space [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7)
@@ -35,7 +36,9 @@ Steps:
 1. Raise a pull request to merge issue 175 branch from UofA-SPI21-team7 fork to Zettlr master.
 1. Create documentation in accordance with [nathanlesage message](https://github.com/Zettlr/Zettlr/issues/175#issuecomment-809194834)
 1. Similar processes to documentation: folk to our repo -> assign tasks -> review document -> raise a pull request
+
 Other ideas:
+
 * Leave a welcome message in the issue#175 to get involve into the community
 * Introduce our plan and design to the product owner to ensure the development is in right track
 
