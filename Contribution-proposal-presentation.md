@@ -31,9 +31,10 @@ https://github.com/Zettlr/Zettlr/issues/175
 ## How do you plan to distribute the work? (1 point)
 
 1. Create sub-issues within [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7) fork
-1. Create branches for sub-issues within [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7) fork
-1. Code within sub-issue branch
-1. Request UofA-SPI21-team7 review via pull review to merge to [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7) fork, issue 175 branch
+1. Branch, commit, pr, review, merge using "[the GitHub flow](https://guides.github.com/introduction/flow/)"
+   1. Create branches for sub-issues within [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7) fork 
+   1. Code within sub-issue branch
+   1. Request UofA-SPI21-team7 review via pull review to merge to [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7) fork, issue 175 branch
 
 ## What’s your timeline? (1 point)
 
