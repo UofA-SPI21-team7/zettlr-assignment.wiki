@@ -14,6 +14,7 @@ https://github.com/Zettlr/Zettlr/issues/175
 
 ## What will you need to do in order to get a contribution accepted? Steps? (4 points)
 
+1. Introduce team and state our team is interested in the issue
 1. Follow [CONTRIBUTING.md](https://github.com/Zettlr/Zettlr/blob/develop/)
 1. Fork Zettlr to our team space [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7)
 1. Create branch for issue 175
