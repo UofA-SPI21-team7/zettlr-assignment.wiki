@@ -4,7 +4,13 @@
 
 ## Which project are you planning to contribute to? (1 point)
 
+https://github.com/Zettlr/Zettlr
+
+https://www.zettlr.com/
+
 ## What contribution are you planning to make? (1 point)
+
+https://github.com/Zettlr/Zettlr/issues/175
 
 ## What will you need to do in order to get a contribution accepted? Steps? (4 points)
 
