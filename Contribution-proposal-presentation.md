@@ -19,9 +19,8 @@ https://github.com/Zettlr/Zettlr/issues/175
 1. Fork Zettlr to our team space [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7)
 1. Create branch for issue 175
 1. Create design, user interface mock-ups
-1. Raise a pull request to merge issue 175 branch from UofA-SPI21-team7 fork to Zettlr master.
-1. Code, review, approvals
 1. Include unit testing
+1. Code, review, approvals
 1. Raise a pull request to merge issue 175 branch from UofA-SPI21-team7 fork to Zettlr master.
 1. Create documentation in accordance with [nathanlesage message](https://github.com/Zettlr/Zettlr/issues/175#issuecomment-809194834)
 
