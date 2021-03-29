@@ -27,6 +27,7 @@ https://github.com/Zettlr/Zettlr/issues/175
 ## What challenges do you expect to encounter? (2 points)
 
 1. Learning new code base
+2. Come across new issues during implementation
 
 ## How do you plan to distribute the work? (1 point)
 
