@@ -23,28 +23,24 @@ Basic functions:
 * Right click menu have an option to access to preference
 
 ## What will you need to do in order to get a contribution accepted? Steps? (4 points)
+
 Steps:
 
-1. Introduce team and state our team is interested in the issue
-1. Follow [CONTRIBUTING.md](https://github.com/Zettlr/Zettlr/blob/develop/)
-1. Fork Zettlr to our team space [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7)
-1. Create branch for issue 175
-1. Identify the specific requirements of issue 175, and set these requirements as different sub-issues in issue board
+1. Leave a welcome message in issue#175 to get involved into the community
+1. Follow [CONTRIBUTING.md](https://github.com/Zettlr/Zettlr/blob/develop/CONTRIBUTING.md)
 1. Create design
+1. Introduce our plan and design to the Zettlr team to ensure the development is on the right track
 1. Include unit testing
-1. Code, review, approvals
+1. Code, team7 review, team7 approvals
 1. Raise a pull request to merge issue 175 branch from UofA-SPI21-team7 fork to Zettlr master.
+1. Address Zettlr team's comments
+1. Re-raise pull request
 1. Create documentation in accordance with [nathanlesage message](https://github.com/Zettlr/Zettlr/issues/175#issuecomment-809194834)
 1. Similar processes to documentation: folk to our repo -> assign tasks -> review document -> raise a pull request
 
-Other ideas:
-
-* Leave a welcome message in the issue#175 to get involve into the community
-* Introduce our plan and design to the product owner to ensure the development is in right track
-
 ## What challenges do you expect to encounter? (2 points)
 
-1. Learning new code base
+1. Learning new code base and technologies (Electron, Vue.js, etc)
 2. Come across new issues during implementation
 3. Windows vs Mac vs Linux
 4. Learn the software building process
@@ -52,11 +48,12 @@ Other ideas:
 
 ## How do you plan to distribute the work? (1 point)
 
-1. Create sub-issues within [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7) fork
-1. Branch, commit, pr, review, merge using "[the GitHub flow](https://guides.github.com/introduction/flow/)"
-   1. Create branches for sub-issues within [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7) fork 
-   1. Code within sub-issue branch
-   1. Request UofA-SPI21-team7 review via pull review to merge to [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7) fork, issue 175 branch
+1. Fork Zettlr/Zettlr to [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7)
+1. Create issues (sub-issues of [issue 175](https://github.com/Zettlr/Zettlr/issues/175)) and assign to team members
+1. Use "[the GitHub flow](https://guides.github.com/introduction/flow/)"
+
+![distribute-the-work](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/distribute-the-work.png)
+
 
 ## What’s your timeline? (1 point)
 
