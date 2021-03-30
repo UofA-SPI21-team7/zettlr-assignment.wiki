@@ -8,6 +8,11 @@ https://github.com/Zettlr/Zettlr
 
 https://www.zettlr.com/
 
+A powerful markdown tool with multiple features:
+* integrated multiple reference managers
+* File-agnostic writing
+* Code highlighting for multiple languages
+
 ## What contribution are you planning to make? (1 point)
 
 https://github.com/Zettlr/Zettlr/issues/175
