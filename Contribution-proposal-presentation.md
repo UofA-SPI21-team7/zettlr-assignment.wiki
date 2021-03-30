@@ -26,7 +26,7 @@ Basic functions:
 
 Steps:
 
-1. Leave a welcome message in issue#175 to get involved into the community
+1. Leave a welcome message in [issue#175](https://github.com/Zettlr/Zettlr/issues/175) to get involved into the community
 1. Follow [CONTRIBUTING.md](https://github.com/Zettlr/Zettlr/blob/develop/CONTRIBUTING.md)
 1. Create design
 1. Introduce our plan and design to the Zettlr team to ensure the development is on the right track
