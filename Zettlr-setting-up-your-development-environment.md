@@ -11,7 +11,7 @@
 1. Select **Run and Debug** from left pane
 1. Select **Debug Main Process**<BR />
    ![Visual Studio Code Debug](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/vscode-debug-01.png)
-1. Zettlr is displayed.
+1. Zettlr is displayed. If not check [Errors](#Errors) below
 
 # Fedora 33 Linux
 
@@ -25,7 +25,7 @@
 1. Select **Run and Debug** from left pane
 1. Select **Debug Main Process**<BR />
    ![Visual Studio Code Debug](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/vscode-debug-01.png)
-1. Zettlr is displayed.
+1. Zettlr is displayed. If not check [Errors](#Errors) below
 
 # MacOS
 
@@ -41,4 +41,23 @@
 1. Select **Run and Debug** from left pane
 1. Select **Debug Main Process**<BR />
    ![Visual Studio Code Debug](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/vscode-debug-01.png)
-1. Zettlr is displayed.
+1. Zettlr is displayed. If not check [Errors](#Errors) below
+
+# Errors
+## Uncaught Error: Cannot find module '/Users/craig/@electron-forge/cli/dist/electron-forge-start'
+
+If following error is displayed:
+```
+Users/craig/Zettlr/node_modules/.bin/electron-forge-vscode-nix . --remote-debugging-port=9223
+Process exited with code 1
+Uncaught Error: Cannot find module '/Users/craig/@electron-forge/cli/dist/electron-forge-start'
+No debugger available, can not send 'variables'
+```
+Edit the file `node_modules/.bin/electron-forge-vscode-nix` and replace:
+```
+node $DIR/../../../@electron-forge/cli/dist/electron-forge-start --vscode -- \~$ARGS\~
+```
+With this:
+```
+node $DIR/../@electron-forge/cli/dist/electron-forge-start --vscode -- \~$ARGS\~
+```
