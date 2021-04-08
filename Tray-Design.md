@@ -52,7 +52,7 @@ _Note:_ Our team's project has a fixed schedule. If our team has time, we can pr
 
       1. Update `electron-builder` (which creates the .deb- and .rpm-packages) and `electron-forge` (which packages the app before the installation-packages .deb and .rpm are created) so that libappindicator is shipped with Zettlr or installed alongside.
 
-      1. If running Gnome, requires gnome-shell extension [AppIndicator Support](https://extensions.gnome.org/extension/615/appindicator-support/) to be installed. Detect if [AppIndicator Support](https://extensions.gnome.org/extension/615/appindicator-support/) is installed. Add an additional check during boot [in this function](https://github.com/Zettlr/Zettlr/blob/develop/source/app/util/environment-check.ts) that sets an environment variable that indicates whether or not support is given.
+      1. If running Gnome, tray requires gnome-shell extension [AppIndicator Support](https://extensions.gnome.org/extension/615/appindicator-support/) to be installed. It is not appropriate to bundle/auto-install a gnome-shell extension. Instead, detect if [AppIndicator Support](https://extensions.gnome.org/extension/615/appindicator-support/) is installed. Add an additional check during boot [in this function](https://github.com/Zettlr/Zettlr/blob/develop/source/app/util/environment-check.ts) that sets an environment variable that indicates whether or not support is given.
 
          _Note:_ This step may be difficult to implement.
 
