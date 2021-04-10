@@ -20,13 +20,13 @@ _Note:_ Our team's project has a fixed schedule. If our team has time, we can pr
 
 1. When `Leave app running in the notification area` (Windows/Linux) / `Show app in the notification area` (MacOS) is true:
 
-   1. Zettlr tray icon is visible in notification area when Zettlr is running. Tray icon is visible when Zettlr window is visible too. This is consistent with [Slack app](https://slack.com) and many more apps.
+   1. If Zettlr is running AND the `Leave app running in the notification area` (Windows/Linux) / `Show app in the notification area` (MacOS) is true, the tray icon will be visible (regardless if Zettlr window(s) are visible or not). This is consistent with [Slack app](https://slack.com) and many more apps.
 
    1. Selecting **File** ➔ **Quit** will quit. This design is unchanged.
 
    1. Windows 10:
 
-      1. Clicking 🗙 in top-right of Zettlr window title bar will hide Zettlr. Zettlr will not quit.
+      1. Clicking 🗙 in the window's titlebar will close the window. Zettlr will not quit.
 
       1. Left click the tray icon will show and bring-to-the-front the Zettlr window in the last displayed location in the last displayed size.
 
@@ -38,7 +38,7 @@ _Note:_ Our team's project has a fixed schedule. If our team has time, we can pr
 
    1. MacOS:
 
-      1. Clicking 🗙 in top-right of Zettlr window title bar will quit, Zettlr design is unchanged.
+      1. Clicking 🗙 in the window's titlebar will close the window. Zettlr design is unchanged.
 
       1. Left click the tray icon ➔ **Open Zettlr** will show and bring-to-the-front the Zettlr window in the last displayed location in the last displayed size. MacOS doesn't support left/right click the tray icon, function is slightly different to Windows 10.
 
@@ -48,7 +48,7 @@ _Note:_ Our team's project has a fixed schedule. If our team has time, we can pr
 
    1. Linux - Gnome desktop:
 
-      1. Clicking 🗙 in top-right of Zettlr window title bar will hide Zettlr. Zettlr will not quit.
+      1. Clicking 🗙 in the window's titlebar will close the window. Zettlr will not quit.
 
       1. Update `electron-builder` (which creates the .deb- and .rpm-packages) and `electron-forge` (which packages the app before the installation-packages .deb and .rpm are created) so that libappindicator is shipped with Zettlr or installed alongside.
 
@@ -66,7 +66,7 @@ _Note:_ Our team's project has a fixed schedule. If our team has time, we can pr
 
    1. Linux - KDE desktop:
 
-      1. Clicking 🗙 in top-right of Zettlr window title bar will hide Zettlr. Zettlr will not quit.
+      1. Clicking 🗙 in the window's titlebar will close the window. Zettlr will not quit.
 
       1. Left click the tray icon ➔ **Open Zettlr** will show and bring-to-the-front the Zettlr window in the last displayed location in the last displayed size. Linux doesn't support left/right click the tray icon, function is slightly different to Windows 10.
 
