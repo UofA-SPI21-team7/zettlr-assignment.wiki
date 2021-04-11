@@ -28,11 +28,11 @@ _Note:_ Our team's project has a fixed schedule. If our team has time, we can pr
 
       1. Clicking 🗙 in the window's titlebar will close the window. Zettlr will not quit.
 
-      1. Left click the tray icon will show and bring-to-the-front the Zettlr window in the last displayed location in the last displayed size.
+      1. Left or Right click the tray icon ➔ **Show Zettlr** will show and bring-to-the-front the Zettlr window in the last displayed location in the last displayed size.
 
          ![Design taskbar](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/Zettlr%23175-design-taskbar.png)
 
-      1. Right click the tray icon ➔ **Quit** will quit Zettlr. Same function as File ➔ Quit. If there are unsaved changes, show and bring-to-the-front the Zettlr window and display the 'There are unsaved changes' modal dialog.
+      1. Left or Right click the tray icon ➔ **Quit** will quit Zettlr. Same function as File ➔ Quit. If there are unsaved changes, show and bring-to-the-front the Zettlr window and display the 'There are unsaved changes' modal dialog.
 
          ![Design Windows 10](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/Zettlr%23175-design-taskbar-with-quit-Windows-10.png)
 
@@ -40,7 +40,7 @@ _Note:_ Our team's project has a fixed schedule. If our team has time, we can pr
 
       1. Clicking 🗙 in the window's titlebar will close the window. Zettlr design is unchanged.
 
-      1. Left click the tray icon ➔ **Open Zettlr** will show and bring-to-the-front the Zettlr window in the last displayed location in the last displayed size. MacOS doesn't support left/right click the tray icon, function is slightly different to Windows 10.
+      1. Left click the tray icon ➔ **Show Zettlr** will show and bring-to-the-front the Zettlr window in the last displayed location in the last displayed size.
 
       1. Left click the tray icon ➔ **Quit** will quit Zettlr. Same function as **File** ➔ **Quit**. If there are unsaved changes, show and bring-to-the-front the Zettlr window and display the 'There are unsaved changes' modal dialog.
 
@@ -58,7 +58,7 @@ _Note:_ Our team's project has a fixed schedule. If our team has time, we can pr
 
       1. If [AppIndicator Support](https://extensions.gnome.org/extension/615/appindicator-support/) support is not detected, disable (grey-out) `Leave app running in the notification area` preference and set to false. Provide hover-over help why the preference is not available.
 
-      1. Left click the tray icon ➔ **Open Zettlr** will show and bring-to-the-front the Zettlr window in the last displayed location in the last displayed size. Linux doesn't support left/right click the tray icon, function is slightly different to Windows 10.
+      1. Left click the tray icon ➔ **Show Zettlr** will show and bring-to-the-front the Zettlr window in the last displayed location in the last displayed size.
 
       1. Left click the tray icon ➔ **Quit** will quit Zettlr. Same function as **File** ➔ **Quit**. If there are unsaved changes, show and bring-to-the-front the Zettlr window and display the 'There are unsaved changes' modal dialog.
 
@@ -68,7 +68,7 @@ _Note:_ Our team's project has a fixed schedule. If our team has time, we can pr
 
       1. Clicking 🗙 in the window's titlebar will close the window. Zettlr will not quit.
 
-      1. Left click the tray icon ➔ **Open Zettlr** will show and bring-to-the-front the Zettlr window in the last displayed location in the last displayed size. Linux doesn't support left/right click the tray icon, function is slightly different to Windows 10.
+      1. Left click the tray icon ➔ **Show Zettlr** will show and bring-to-the-front the Zettlr window in the last displayed location in the last displayed size.
 
       1. Left click the tray icon ➔ **Quit** will quit Zettlr. Same function as **File** ➔ **Quit**. If there are unsaved changes, show and bring-to-the-front the Zettlr window and display the 'There are unsaved changes' modal dialog.
 
