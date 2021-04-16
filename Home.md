@@ -2,3 +2,4 @@
 * [[Zettlr supported operating systems]]
 * [[Zettlr setting up your development environment]]
 * [[Tray design]]
+* [[Zettlr creating packages]]
