@@ -5,6 +5,7 @@
 1. Install [yarn](https://yarnpkg.com/)
 1. Install [Visual Studio Code](https://code.visualstudio.com/)
 1. Using git, clone Zettlr. `git clone https://github.com/UofA-SPI21-team7/Zettlr.git`
+1. Ensure `bash.exe` is in the `PATH`. git includes `bash.exe`.
 1. [Setting Up Your Development Environment](https://docs.zettlr.com/en/get-involved/#setting-up-your-development-environment)
 1. Using Visual Studio Code, File ➔ Open Folder...
 1. Select Zettlr folder
