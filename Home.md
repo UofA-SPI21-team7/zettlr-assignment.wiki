@@ -3,3 +3,4 @@
 * [[Zettlr setting up your development environment]]
 * [[Tray design]]
 * [[Zettlr creating packages]]
+* [[Contribution to an open source project]]
