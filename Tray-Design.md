@@ -56,7 +56,9 @@ _Note:_ Our team's project has a fixed schedule. If our team has time, we can pr
 
          _Note:_ This step may be difficult to implement.
 
-      1. If [AppIndicator Support](https://extensions.gnome.org/extension/615/appindicator-support/) support is not detected, disable (grey-out) `Leave app running in the notification area` preference and set to false. Provide hover-over help why the preference is not available.
+      1. If [AppIndicator Support](https://extensions.gnome.org/extension/615/appindicator-support/) support is not detected, disable (grey-out) `Leave app running in the notification area` preference and set to false. Show help why the preference is not available, as follows:
+
+         ![Advanced Preferences](https://user-images.githubusercontent.com/5193990/117012082-b4992100-ad2d-11eb-8ee2-f03eb8923839.png)
 
       1. Left click the tray icon ➔ **Show Zettlr** will show and bring-to-the-front the Zettlr window in the last displayed location in the last displayed size.
 
