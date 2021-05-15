@@ -1,8 +1,8 @@
 > From [assignment](https://myuni.adelaide.edu.au/courses/64871/assignments/215155):
 
-# Date: 31-May-2021 9am
+# Date: 31-May-2021 12pm
 
-> From [schedule for team presentations](https://myuni.adelaide.edu.au/courses/64871/discussion_topics/545840).
+> From [team presentation schedule, corrected times](https://myuni.adelaide.edu.au/courses/64871/discussion_topics/546784).
 
 
 ## What did you contribute? (1 point)
