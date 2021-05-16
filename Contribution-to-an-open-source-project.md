@@ -7,12 +7,53 @@
 
 ## What did you contribute? (1 point)
 
+A tray in the system notification area for Zettlr.  
+Issue [#175](https://github.com/Zettlr/Zettlr/issues/175). Pull request [#1959](https://github.com/Zettlr/Zettlr/pull/1959)
+
+![Tray Windows 10](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/Zettlr%23175-design-taskbar-with-quit-Windows-10.png)
+![Tray MacOS](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/Zettlr%23175-design-taskbar-with-quit-MacOS.png)
+![Tray Linux Gnome](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/Zettlr%23175-design-taskbar-with-quit-Fedora-33-Gnome.png)
+
+Plus a preference for the tray:
+
+![Advanced Preferences](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/0f63ef3fd7f274f6dd6a6ff5c0fdb80b18c44a97/images/Zettlr%23175-design-preferences-Windows-10-Linux.png)
+
 ## What was the outcome of your attempted contribution? (1 point)
 
 ## What steps did you actually have to follow to contribute? (5 points)
 
+1. Follow [Get involved](https://docs.zettlr.com/en/get-involved/)
+1. Follow [CONTRIBUTING](https://github.com/Zettlr/Zettlr/blob/develop/CONTRIBUTING.md)
+1. Follow [PULL_REQUEST_TEMPLATE.md](https://raw.githubusercontent.com/Zettlr/Zettlr/develop/.github/PULL_REQUEST_TEMPLATE.md)
+   - [ ] I documented all behaviour as far as I could do.
+   - [ ] I target the develop-branch, and *not* the master branch.
+   - [ ] I have tested this extensively and paid extra attention to
+        potential cross-platform issues (e.g. Cmd/Ctrl/Super-key bindings)
+   - [ ] I have made use of ESLint using the provided configuration from the
+        repository's .eslintrc.json file, and it did not complain.
+   - [ ] I have added an entry to the CHANGELOG.md.
+   - [ ] I matched my code-style to the repository (as far as possible).
+   - [ ] I do agree that my code will be published under the GNU GPL v3 license.
+   - [ ] As far as JS-files are concerned, I made sure to copy (in case of new files)
+        or adapt (in case of existing files) the info in the header.
+   - [ ] I synced the latest commits to develop shortly before proposing
+        so that no merge issues occur.
+
+
 ## What challenges did you have to overcome? (5 points)
 
+1. Zettlr didn't build. Raised 2 bugs [#1850](https://github.com/Zettlr/Zettlr/issues/1850) & [#1851](https://github.com/Zettlr/Zettlr/issues/1851). Raised a pull request [#1852](https://github.com/Zettlr/Zettlr/pull/1852). Merged by Zettlr developer [nathanlesage](https://github.com/nathanlesage).
+1. Debugging was challenging.
+   1. Debugging the main process worked ok. Unable to debug the renderer process. Unable to debug the [Vue.js](https://vuejs.org/).
+   1. Zettlr supports hot-loading, but was unrelable.
+   1. After a code change, debugging line numbers didn't always align on the first run. Works on the second attempt.
+   1. Zettlr in developer mode takes a long time to start. About 1 minute on a MacBook Air.
+1. [Developer documentation](https://docs.zettlr.com/en/get-involved/) is out-of-date. Documented developer commands do not exist: `build:quick` `handlebars` `release:this` `release:win` `watch` `wp:dev` 
+
+
 ## What was your experience interacting with the Open Source community? (4 points)
+
+1. Quick and friendly [welcome message](https://github.com/Zettlr/Zettlr/issues/175#issuecomment-809194834) in response to our team's [introduction message](https://github.com/Zettlr/Zettlr/issues/175#issuecomment-809078533).
+1. Responded positively to our team's design [1st](https://github.com/Zettlr/Zettlr/issues/175#issuecomment-814766777). Provided suggested improvements, tips on the Zettlr's code layout, and checklists of things to do (translation, documentation)
 
 ## What did you learn from the feedback you received on your pull request(s)? (4 points)
