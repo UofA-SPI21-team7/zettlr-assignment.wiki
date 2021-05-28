@@ -8,7 +8,7 @@
 ## What did you contribute? (1 point)
 
 A tray in the system notification area for Zettlr.  
-Issue [#175](https://github.com/Zettlr/Zettlr/issues/175). Pull request [#1959](https://github.com/Zettlr/Zettlr/pull/1959)
+Issue [#175](https://github.com/Zettlr/Zettlr/issues/175). Pull request [#2026](https://github.com/Zettlr/Zettlr/pull/2026)
 
 ![Tray Windows 10](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/Zettlr%23175-design-taskbar-with-quit-Windows-10.png)
 ![Tray MacOS](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/Zettlr%23175-design-taskbar-with-quit-MacOS.png)
@@ -19,6 +19,11 @@ Plus a preference for the tray:
 ![Advanced Preferences](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/0f63ef3fd7f274f6dd6a6ff5c0fdb80b18c44a97/images/Zettlr%23175-design-preferences-Windows-10-Linux.png)
 
 ## What was the outcome of your attempted contribution? (1 point)
+
+1. Positive review of design from Zettlr developers. Issue [#175](https://github.com/Zettlr/Zettlr/issues/175)
+1. Positive review of implementation from Zettlr developers. Pull request [#1959](https://github.com/Zettlr/Zettlr/pull/1959)
+1. Awaiting merge of updated implementation from Zettlr developers. Pull request [#2026](https://github.com/Zettlr/Zettlr/pull/2026)
+1. Awaiting merge of documentation from Zettlr developers. Pull request [#103](https://github.com/Zettlr/zettlr-docs/pull/103)
 
 ## What steps did you actually have to follow to contribute? (5 points)
 
@@ -42,7 +47,11 @@ Plus a preference for the tray:
 
 ## What challenges did you have to overcome? (5 points)
 
-1. Zettlr didn't build. Raised 2 bugs [#1850](https://github.com/Zettlr/Zettlr/issues/1850) & [#1851](https://github.com/Zettlr/Zettlr/issues/1851). Raised a pull request [#1852](https://github.com/Zettlr/Zettlr/pull/1852). Merged by Zettlr developer [nathanlesage](https://github.com/nathanlesage).
+1. Zettlr didn't build. Raised 3 bugs and a pull request:
+   1. [#1850](https://github.com/Zettlr/Zettlr/issues/1850)
+   1. [#1851](https://github.com/Zettlr/Zettlr/issues/1851)
+      1. PR [#1852](https://github.com/Zettlr/Zettlr/pull/1852) Merged by Zettlr developer [nathanlesage](https://github.com/nathanlesage).
+   1. [#2029](https://github.com/Zettlr/Zettlr/issues/2029)
 1. Debugging was challenging.
    1. Debugging the main process worked ok. Unable to debug the renderer process. Unable to debug the [Vue.js](https://vuejs.org/).
    1. Zettlr supports hot-loading, but was unrelable.
@@ -55,5 +64,15 @@ Plus a preference for the tray:
 
 1. Quick and friendly [welcome message](https://github.com/Zettlr/Zettlr/issues/175#issuecomment-809194834) in response to our team's [introduction message](https://github.com/Zettlr/Zettlr/issues/175#issuecomment-809078533).
 1. Responded positively to our team's design [1st](https://github.com/Zettlr/Zettlr/issues/175#issuecomment-814766777). Provided suggested improvements, tips on the Zettlr's code layout, and checklists of things to do (translation, documentation)
+1. Helpful forums. Provided assistance to two questions from our team on the forums.
+   1. [How to add translatable strings](https://forum.zettlr.com/discussion/417/how-to-add-translatable-strings-to-zettlr-during-development)
+   1. [Help documentation screenshots](https://forum.zettlr.com/discussion/424/updating-zettlr-documentation-screenshots-images-theme)
+1. Community members have their own schedule and review feedback can take time. Our first PR [#1959](https://github.com/Zettlr/Zettlr/pull/1959) received quick initial feedback, but the full review took 11 days.
+1. Contribution process can be easily held up by the open source community. For example, the core Zettlr developer was fairly inactive in late-May because he is studying for an exam on 1st June.
 
 ## What did you learn from the feedback you received on your pull request(s)? (4 points)
+
+1. It was a good idea to share a design with Zettlr developers before sharing the implementation. Design received very quick review. Our team exchanged design and ideas back-and-forth with Zettlr developers six times in 16 days. Implementation review is much slower - one exchange in 11 days.
+1. Our initial pull request didn't put the code in the right place according to the Zettlr layout and Zettlr developers. Our team could have engaged to the Zettlr developers earlier about the right place.
+1. Zettlr developer review provided high quality comments. The comments provided clear guidance which resulted in much clearer code. Code clarity seemed the highest priority.
+1. Zettlr contributions require lint before pull requests. lint helps the Zettlr's reviewer efficiency
