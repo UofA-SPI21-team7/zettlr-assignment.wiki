@@ -54,9 +54,11 @@ Plus a preference for the tray:
    1. [#2029](https://github.com/Zettlr/Zettlr/issues/2029)
 1. Debugging was challenging.
    1. Debugging the main process worked ok. Unable to debug the renderer process. Unable to debug the [Vue.js](https://vuejs.org/).
-   1. Zettlr supports hot-loading, but was unrelable.
+   1. Zettlr supports hot-loading, but was unreliable.
    1. After a code change, debugging line numbers didn't always align on the first run. Works on the second attempt.
-   1. Zettlr in developer mode takes a long time to start. About 1 minute on a MacBook Air.
+   1. Zettlr in developer mode takes a long time to start. About 1 minute on a MacBook Air and 2 minutes on windows 10.
+   1. It is hard to identify a bug is raised by our development or it is an existing bug in main branch.
+1. Testing is challenging as the Tray feature is applied on multiple platforms. It takes times to install different OS and test on them.
 1. [Developer documentation](https://docs.zettlr.com/en/get-involved/) is out-of-date. Documented developer commands do not exist: `build:quick` `handlebars` `release:this` `release:win` `watch` `wp:dev` 
 
 
@@ -72,7 +74,7 @@ Plus a preference for the tray:
 
 ## What did you learn from the feedback you received on your pull request(s)? (4 points)
 
-1. It was a good idea to share a design with Zettlr developers before sharing the implementation. Design received very quick review. Our team exchanged design and ideas back-and-forth with Zettlr developers six times in 16 days. Implementation review is much slower - one exchange in 11 days.
+1. It was a good idea to share a design with Zettlr developers before sharing the implementation. Design received very quick review. Our team exchanged design and ideas back-and-forth with Zettlr developers six times in 16 days. Implementation review is much slower - one exchange in 11 days (Due project owner is a student and it is end of semester).
 1. Our initial pull request didn't put the code in the right place according to the Zettlr layout and Zettlr developers. Our team could have engaged to the Zettlr developers earlier about the right place.
 1. Zettlr developer review provided high quality comments. The comments provided clear guidance which resulted in much clearer code. Code clarity seemed the highest priority.
 1. Zettlr contributions require lint before pull requests. lint helps the Zettlr's reviewer efficiency
