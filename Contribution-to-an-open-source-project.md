@@ -66,6 +66,7 @@ Plus a preference for the tray:
 
 ## What steps did you actually have to follow to contribute? (5 points)
 
+1. An internal use procedure of raising PR and issues.
 1. Follow [Get involved](https://docs.zettlr.com/en/get-involved/)
 1. Follow [CONTRIBUTING](https://github.com/Zettlr/Zettlr/blob/develop/CONTRIBUTING.md)
 1. Follow [PULL_REQUEST_TEMPLATE.md](https://raw.githubusercontent.com/Zettlr/Zettlr/develop/.github/PULL_REQUEST_TEMPLATE.md)
