@@ -8,7 +8,9 @@
 ## What did you contribute? (1 point)
 
 A tray in the system notification area for Zettlr.  
-Issue [#175](https://github.com/Zettlr/Zettlr/issues/175). Pull request [#2026](https://github.com/Zettlr/Zettlr/pull/2026)
+* Issue [#175](https://github.com/Zettlr/Zettlr/issues/175).
+* Implementation pull request [#2026](https://github.com/Zettlr/Zettlr/pull/2026)
+* Documentation pull request [#103](https://github.com/Zettlr/zettlr-docs/pull/103)
 
 19 files changed, 395 insertions(+), 19 deletions(-)
 
@@ -34,6 +36,17 @@ Issue [#175](https://github.com/Zettlr/Zettlr/issues/175). Pull request [#2026](
 |7       |0       |source/win-preferences/schema/advanced.js|
 |3       |1       |webpack.main.config.js|
 
+ 8 files changed, 34 insertions(+)
+| Added  | Deleted | Filename |
+| ------ | ------- | :-------- |
+|1       |0       |config/en.yml|
+|-       |-       |docs/en/img/zettlr-icon-16x16.png|
+|-       |-       |docs/en/img/zettlr-taskbar-Windows-10.png|
+|-       |-       |docs/en/img/zettlr-taskbar-change-save-warning-Windows-10.png|
+|-       |-       |docs/en/img/zettlr-taskbar-extension-support-warning.png|
+|-       |-       |docs/en/img/zettlr-taskbar-with-quit-Windows-10.png|
+|8       |0       |docs/en/reference/settings.md|
+|25      |0       |docs/en/reference/tray.md|
 
 
 ![Tray Windows 10](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/Zettlr%23175-design-taskbar-with-quit-Windows-10.png)
