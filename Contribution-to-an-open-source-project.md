@@ -10,6 +10,32 @@
 A tray in the system notification area for Zettlr.  
 Issue [#175](https://github.com/Zettlr/Zettlr/issues/175). Pull request [#2026](https://github.com/Zettlr/Zettlr/pull/2026)
 
+19 files changed, 395 insertions(+), 19 deletions(-)
+
+| Added  | Deleted | Filename |
+| ------ | ------- | :-------- |
+|1       |0       |CHANGELOG.md|
+|2       |0       |electron-builder.yml|
+|82      |0       |forge.config.js|
+|-       |-       |resources/icons/png/22x22_white.png|
+|4       |0       |source/app/lifecycle.ts|
+|1       |0       |source/app/service-providers/assets/get-config-template.ts|
+|1       |0       |source/app/service-providers/assets/types.config-provider.d.ts|
+|4       |0       |source/app/service-providers/assets/types.tray-provider.d.ts|
+|144     |0       |source/app/service-providers/tray-provider.ts|
+|56      |0       |source/app/util/environment-check.ts|
+|2       |0       |source/common/vue/form/Form.vue|
+|40      |11      |source/common/vue/form/elements/Checkbox.vue|
+|2       |0       |source/global.d.ts|
+|6       |4       |source/main.ts|
+|22      |3       |source/main/modules/window-manager/index.ts|
+|7       |0       |source/main/zettlr.ts|
+|11      |0       |source/win-preferences/preferences.vue|
+|7       |0       |source/win-preferences/schema/advanced.js|
+|3       |1       |webpack.main.config.js|
+
+
+
 ![Tray Windows 10](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/Zettlr%23175-design-taskbar-with-quit-Windows-10.png)
 ![Tray MacOS](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/Zettlr%23175-design-taskbar-with-quit-MacOS.png)
 ![Tray Linux Gnome](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/Zettlr%23175-design-taskbar-with-quit-Fedora-33-Gnome.png)
@@ -78,3 +104,4 @@ Plus a preference for the tray:
 1. Our initial pull request didn't put the code in the right place according to the Zettlr layout and Zettlr developers. Our team could have engaged to the Zettlr developers earlier about the right place.
 1. Zettlr developer review provided high quality comments. The comments provided clear guidance which resulted in much clearer code. Code clarity seemed the highest priority.
 1. Zettlr contributions require lint before pull requests. lint helps the Zettlr's reviewer efficiency
+1. Be patient. Allow reviewers plenty of time. Open source developer's schedule different to our team's schedule.
