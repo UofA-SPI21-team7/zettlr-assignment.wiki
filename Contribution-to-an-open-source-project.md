@@ -84,7 +84,7 @@ Plus a preference for the tray:
    1. After a code change, debugging line numbers didn't always align on the first run. Works on the second attempt.
    1. Zettlr in developer mode takes a long time to start. About 1 minute on a MacBook Air and 2 minutes on windows 10.
    1. It is hard to identify a bug is raised by our development or it is an existing bug in main branch.
-1. Testing is challenging as the Tray feature is applied on multiple platforms. It takes times to install different OS and test on them.
+1. Testing is challenging as the Tray feature is applied on multiple platforms. It takes times to get different OS and test on them.
 1. [Developer documentation](https://docs.zettlr.com/en/get-involved/) is out-of-date. Documented developer commands do not exist: `build:quick` `handlebars` `release:this` `release:win` `watch` `wp:dev` 
 
 
