@@ -12,7 +12,7 @@ A tray in the system notification area for Zettlr.
 * Implementation pull request [#2026](https://github.com/Zettlr/Zettlr/pull/2026)
 * Documentation pull request [#103](https://github.com/Zettlr/zettlr-docs/pull/103)
 
-19 files changed, 395 insertions(+), 19 deletions(-)
+**Implementation**: 19 files changed, 395 insertions(+), 19 deletions(-)
 
 | Added  | Deleted | Filename |
 | ------ | ------- | :-------- |
@@ -36,7 +36,7 @@ A tray in the system notification area for Zettlr.
 |7       |0       |source/win-preferences/schema/advanced.js|
 |3       |1       |webpack.main.config.js|
 
- 8 files changed, 34 insertions(+)
+**Documentation**: 8 files changed, 34 insertions(+)
 | Added  | Deleted | Filename |
 | ------ | ------- | :-------- |
 |1       |0       |config/en.yml|
