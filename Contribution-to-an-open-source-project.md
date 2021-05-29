@@ -5,7 +5,7 @@
 > From [team presentation schedule, corrected times](https://myuni.adelaide.edu.au/courses/64871/discussion_topics/546784).
 
 
-## What did you contribute? (1 point) (30s)
+## What did you contribute? (1 point) (30s) (Zihe Peter)
 
 A tray in the system notification area for Zettlr.  
 * Issue [#175](https://github.com/Zettlr/Zettlr/issues/175).
@@ -57,14 +57,14 @@ Plus a preference for the tray:
 
 ![Advanced Preferences](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/0f63ef3fd7f274f6dd6a6ff5c0fdb80b18c44a97/images/Zettlr%23175-design-preferences-Windows-10-Linux.png)
 
-## What was the outcome of your attempted contribution? (1 point) (30s)
+## What was the outcome of your attempted contribution? (1 point) (30s) (Zihe Peter Wang)
 
 1. Positive review of design from Zettlr developers. Issue [#175](https://github.com/Zettlr/Zettlr/issues/175)
 1. Positive review of implementation from Zettlr developers. Pull request [#1959](https://github.com/Zettlr/Zettlr/pull/1959)
 1. Awaiting merge of updated implementation from Zettlr developers. Pull request [#2026](https://github.com/Zettlr/Zettlr/pull/2026)
 1. Awaiting merge of documentation from Zettlr developers. Pull request [#103](https://github.com/Zettlr/zettlr-docs/pull/103)
 
-## What steps did you actually have to follow to contribute? (5 points) (2.5mins)
+## What steps did you actually have to follow to contribute? (5 points) (2.5mins) (Craig)
 
 1. An internal use procedure of raising PR and issues.
 1. Follow [Get involved](https://docs.zettlr.com/en/get-involved/)
@@ -85,7 +85,7 @@ Plus a preference for the tray:
         so that no merge issues occur.
 
 
-## What challenges did you have to overcome? (5 points) (2.5mins)
+## What challenges did you have to overcome? (5 points) (2.5mins) (Zihe Peter)
 
 1. Zettlr didn't build. Raised 3 bugs and a pull request:
    1. [#1850](https://github.com/Zettlr/Zettlr/issues/1850)
@@ -102,7 +102,7 @@ Plus a preference for the tray:
 1. [Developer documentation](https://docs.zettlr.com/en/get-involved/) is out-of-date. Documented developer commands do not exist: `build:quick` `handlebars` `release:this` `release:win` `watch` `wp:dev` 
 
 
-## What was your experience interacting with the Open Source community? (4 points) (2mins)
+## What was your experience interacting with the Open Source community? (4 points) (2mins) (Tianqing)
 
 1. Quick and friendly [welcome message](https://github.com/Zettlr/Zettlr/issues/175#issuecomment-809194834) in response to our team's [introduction message](https://github.com/Zettlr/Zettlr/issues/175#issuecomment-809078533).
 1. Responded positively to our team's design [1st](https://github.com/Zettlr/Zettlr/issues/175#issuecomment-814766777). Provided suggested improvements, tips on the Zettlr's code layout, and checklists of things to do (translation, documentation)
@@ -112,7 +112,7 @@ Plus a preference for the tray:
 1. Community members have their own schedule and review feedback can take time. Our first PR [#1959](https://github.com/Zettlr/Zettlr/pull/1959) received quick initial feedback, but the full review took 11 days.
 1. Contribution process can be easily held up by the open source community. For example, the core Zettlr developer was fairly inactive in late-May because he is studying for an exam on 1st June.
 
-## What did you learn from the feedback you received on your pull request(s)? (4 points) (2mins)
+## What did you learn from the feedback you received on your pull request(s)? (4 points) (2mins) (Tianqing)
 
 1. It was a good idea to share a design with Zettlr developers before sharing the implementation. Design received very quick review. Our team exchanged design and ideas back-and-forth with Zettlr developers six times in 16 days. Implementation review is much slower - one exchange in 11 days (Due project owner is a student and it is end of semester).
 1. Our initial pull request didn't put the code in the right place according to the Zettlr layout and Zettlr developers. Our team could have engaged to the Zettlr developers earlier about the right place.
