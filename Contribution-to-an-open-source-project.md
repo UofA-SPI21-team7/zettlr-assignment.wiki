@@ -66,7 +66,12 @@ Plus a preference for the tray:
 
 ## What steps did you actually have to follow to contribute? (5 points) (2.5mins) (Craig)
 
-1. An internal use procedure of raising PR and issues.
+1. Fork Zettlr/Zettlr to [UofA-SPI21-team7](https://github.com/UofA-SPI21-team7)
+1. Create issues (sub-issues of [issue 175](https://github.com/Zettlr/Zettlr/issues/175)) and team members self-assign
+1. Use "[the GitHub flow](https://guides.github.com/introduction/flow/)". Team members review code.
+
+   ![distribute-the-work](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/distribute-the-work.png)
+
 1. Follow [Get involved](https://docs.zettlr.com/en/get-involved/)
 1. Follow [CONTRIBUTING](https://github.com/Zettlr/Zettlr/blob/develop/CONTRIBUTING.md)
 1. Follow [PULL_REQUEST_TEMPLATE.md](https://raw.githubusercontent.com/Zettlr/Zettlr/develop/.github/PULL_REQUEST_TEMPLATE.md)
@@ -95,7 +100,7 @@ Plus a preference for the tray:
 1. Debugging was challenging.
    1. Debugging the main process worked ok. Unable to debug the renderer process. Unable to debug the [Vue.js](https://vuejs.org/).
    1. Zettlr supports hot-loading, but was unreliable.
-   1. After a code change, debugging line numbers didn't always align on the first run. Works on the second attempt.
+   1. Debugging breakpoints often didn't work on first attempt. Works on the second attempt.
    1. Zettlr in developer mode takes a long time to start. About 1 minute on a MacBook Air and 2 minutes on windows 10.
    1. It is hard to identify a bug is raised by our development or it is an existing bug in main branch.
 1. Testing is challenging as the Tray feature is applied on multiple platforms. It takes times to get different OS and test on them.
@@ -114,9 +119,12 @@ Plus a preference for the tray:
 
 ## What did you learn from the feedback you received on your pull request(s)? (4 points) (2mins) (Tianqing)
 
-1. It was a good idea to share a design with Zettlr developers before sharing the implementation. Design received very quick review. Our team exchanged design and ideas back-and-forth with Zettlr developers six times in 16 days. Implementation review is much slower - one exchange in 11 days (Due project owner is a student and it is end of semester).
+1. It was a good idea to share a design with Zettlr developers before sharing the implementation. Design received very quick review. Our team exchanged design and ideas back-and-forth with Zettlr developers six times in 16 days. Implementation review is much slower - one exchange in 11 days (Due project owner is a student and has an exam on 1st June).
 1. Our initial pull request didn't put the code in the right place according to the Zettlr layout and Zettlr developers. Our team could have engaged to the Zettlr developers earlier about the right place.
-1. Zettlr developer review provided high quality comments. The comments provided clear guidance which resulted in much clearer code. Code clarity seemed the highest priority.
+1. Zettlr developer review provided high quality comments on our team's code. Review comment themes:
+   1. Better architecture (location of where changes should go)
+   1. Clearer code
+   1. More code comments
 1. Require to add proper comment in code for functionality description
 1. Zettlr contributions require lint before pull requests. lint helps the Zettlr's reviewer efficiency
 1. Be patient. Allow reviewers plenty of time. Open source developer's schedule different to our team's schedule.
