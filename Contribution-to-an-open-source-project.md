@@ -117,5 +117,6 @@ Plus a preference for the tray:
 1. It was a good idea to share a design with Zettlr developers before sharing the implementation. Design received very quick review. Our team exchanged design and ideas back-and-forth with Zettlr developers six times in 16 days. Implementation review is much slower - one exchange in 11 days (Due project owner is a student and it is end of semester).
 1. Our initial pull request didn't put the code in the right place according to the Zettlr layout and Zettlr developers. Our team could have engaged to the Zettlr developers earlier about the right place.
 1. Zettlr developer review provided high quality comments. The comments provided clear guidance which resulted in much clearer code. Code clarity seemed the highest priority.
+1. Require to add proper comment in code for functionality description
 1. Zettlr contributions require lint before pull requests. lint helps the Zettlr's reviewer efficiency
 1. Be patient. Allow reviewers plenty of time. Open source developer's schedule different to our team's schedule.
