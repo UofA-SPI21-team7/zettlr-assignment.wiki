@@ -72,22 +72,31 @@ Plus a preference for the tray:
 
    ![distribute-the-work](https://raw.githubusercontent.com/UofA-SPI21-team7/zettlr-assignment/main/images/distribute-the-work.png)
 
-1. Follow [Get involved](https://docs.zettlr.com/en/get-involved/)
+1. Follow [Get involved](https://docs.zettlr.com/en/get-involved/). Summary:
+   1. Resources, forums, reddit, twitter
+   1. Translating
+   1. PR
+   1. Setting up development environment
+   1. Development commands,
+   1. Project Structure
 1. Follow [CONTRIBUTING](https://github.com/Zettlr/Zettlr/blob/develop/CONTRIBUTING.md)
+   1. Rehash of above
+   1. Stack, with linked documentation
+   1. Issue tracker
 1. Follow [PULL_REQUEST_TEMPLATE.md](https://raw.githubusercontent.com/Zettlr/Zettlr/develop/.github/PULL_REQUEST_TEMPLATE.md)
-   - [ ] I documented all behaviour as far as I could do.
-   - [ ] I target the develop-branch, and *not* the master branch.
-   - [ ] I have tested this extensively and paid extra attention to
-        potential cross-platform issues (e.g. Cmd/Ctrl/Super-key bindings)
-   - [ ] I have made use of ESLint using the provided configuration from the
-        repository's .eslintrc.json file, and it did not complain.
-   - [ ] I have added an entry to the CHANGELOG.md.
-   - [ ] I matched my code-style to the repository (as far as possible).
-   - [ ] I do agree that my code will be published under the GNU GPL v3 license.
-   - [ ] As far as JS-files are concerned, I made sure to copy (in case of new files)
-        or adapt (in case of existing files) the info in the header.
-   - [ ] I synced the latest commits to develop shortly before proposing
-        so that no merge issues occur.
+   1. Document
+   1. develop branch
+   1. Tested, cross-platform issues
+   1. Lint
+   1. CHANGELOG.md.
+   1. code-style.
+   1. License: GNU GPL v3.
+   1. Code header.
+   1. synced upstream.
+1. Follow boring-cyborg (bot posts on first PR)
+   1. Follow the JSStandard coding style? Code comments
+   1. Follow coding coding habits
+   1. `yarn lint`
 
 
 ## What challenges did you have to overcome? (5 points) (2.5mins) (Zihe Peter)
