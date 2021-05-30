@@ -81,7 +81,7 @@ Plus a preference for the tray:
    1. Project Structure
 1. Follow [CONTRIBUTING](https://github.com/Zettlr/Zettlr/blob/develop/CONTRIBUTING.md)
    1. Rehash of above
-   1. Stack, with linked documentation
+   1. Development stack, with linked documentation
    1. Issue tracker
 1. Follow [PULL_REQUEST_TEMPLATE.md](https://raw.githubusercontent.com/Zettlr/Zettlr/develop/.github/PULL_REQUEST_TEMPLATE.md)
    1. Document
