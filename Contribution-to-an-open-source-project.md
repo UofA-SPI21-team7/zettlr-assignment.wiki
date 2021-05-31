@@ -84,7 +84,7 @@ Plus a preference for the tray:
    1. Development stack, with linked documentation
    1. Issue tracker
 1. Follow [PULL_REQUEST_TEMPLATE.md](https://raw.githubusercontent.com/Zettlr/Zettlr/develop/.github/PULL_REQUEST_TEMPLATE.md)
-   1. Document
+   1. Document (8 files, 34 lines)
    1. develop branch
    1. Tested, cross-platform issues
    1. Lint
